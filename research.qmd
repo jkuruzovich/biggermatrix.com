@@ -195,6 +195,16 @@ Organizational Behavior and Human Decision Processes, 105(1), 52-66, 2008
 
 - **Arhin, K., Kuruzovich, J., Hickman, L.** "Learning from Exemplar Answers: Improving Algorithmic Fairness in Personnel Selection Through Loose Coupling." *(Best Paper Award, INFORMS CIST Conference)*
 
+- **Das, A., Singh, T., Kuruzovich, J., Ravichandran, T.** "Generative AI and Job Demand: Evidence from Job Postings."
+
+- **Alrubaiaan, O., Kuruzovich, J., Cabral, J.** "A Novel Approach to Measuring Late-Stage Pivots Using Large Language Models."
+
+- **Fernandes Marinho Ferreira, V., Kuruzovich, J., Chen, K.** "The Role of Government Grants in Shaping Entrepreneurial Ecosystems: An Analysis of NSF Programs."
+
+- **Das, A., Kuruzovich, J., Souyris, S.** "The Role of AI in Demand Modulation in B2B Auto Auctions."
+
+- **Kuruzovich, J., Fernandes Marinho Ferreira, V., Yu, S.** "Text+ Matching for Startups: An Experimental Evaluation of Methods for Controlling Confounding."
+
 ---
 
 

@@ -1,0 +1,82 @@
+---
+title: "Work"
+pagetitle: "Work | Bigger Matrix Consulting"
+description: "Selected applied AI projects in manufacturing, hiring, healthcare, gaming, and online marketplaces."
+format:
+  html:
+    toc: true
+---
+
+::: {.page-content}
+
+# Work
+
+These are applied AI projects Jason Kuruzovich has led or contributed to through research and university--industry collaborations. Partner organizations are described by sector rather than by name. Each one ends with what a smaller business can take from it.
+
+::: {.case-study}
+[Manufacturing]{.case-sector}
+
+### A private AI assistant that keeps trade secrets in the building {#secure-llm}
+
+**The problem.** Manufacturers see what large language models can do, but many cannot send drawings, process notes, or customer specifications to a cloud service.
+
+**The work.** Led development of a system that runs language models entirely inside the manufacturer's own environment. It answers questions from the company's own documents and improves through feedback from the people who use it.
+
+**The takeaway.** You do not have to choose between using AI and protecting confidential information. The setup can be matched to how sensitive your data is.
+:::
+
+::: {.case-study}
+[Hiring]{.case-sector}
+
+### Making a hiring algorithm fairer without making it worse {#fair-hiring}
+
+**The problem.** Machine learning models that score job candidates can reproduce the gaps between demographic groups found in the data they learn from.
+
+**The work.** Working with data from an interviewing and selection platform, the research team showed that changing how the training data is balanced reduces differences between groups in the model's scores. The paper received the 2025 Personnel Psychology Best Paper Award and the SIOP Jeanneret Award.
+
+**The takeaway.** If AI helps you screen applicants, tenants, or customers, it should be checked for bias before you rely on it, and there are practical ways to reduce that bias.
+:::
+
+::: {.case-study}
+[Healthcare]{.case-sector}
+
+### Finding the people who most need help {#population-health}
+
+**The problem.** A health insurer wanted to know which members would benefit most from care management programs, and whether those programs were working.
+
+**The work.** A multi-year research collaboration built predictive models to identify members for outreach and used causal methods to measure program results. The findings were published in peer-reviewed computing and health informatics venues.
+
+**The takeaway.** Prediction tells you where to look; measurement tells you whether what you did worked. Even a small business can ask both questions of its own customer data.
+:::
+
+::: {.case-study}
+[Gaming]{.case-sector}
+
+### Testing a product decision before betting on it {#experiments}
+
+**The problem.** A game studio needed to know whether pairing new players with computer-controlled teammates would help them stay with a competitive multiplayer game.
+
+**The work.** The team ran a field experiment inside the live game and applied causal modeling to separate the real effect of the change from everything else going on.
+
+**The takeaway.** A simple, well-run test beats a confident guess. The same approach works for a new price, a new email, or a new store layout.
+:::
+
+::: {.case-study}
+[Online marketplaces]{.case-sector}
+
+### Reading the market from transaction data {#marketplaces}
+
+**The problem.** A business-to-business vehicle auction marketplace generates a constant stream of bids and sales that could say something about where demand is heading.
+
+**The work.** Funded research examined how auction activity can serve as an early indicator of wider economic conditions and how AI tools shape demand on the platform.
+
+**The takeaway.** The records you already keep, such as sales, quotes, and inquiries, often hold signals you are not yet using.
+:::
+
+---
+
+## Have a problem like one of these?
+
+[Start a conversation](/contact.qmd){.btn .btn-primary}
+
+:::

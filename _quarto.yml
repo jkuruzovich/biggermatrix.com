@@ -20,11 +20,14 @@ website:
     logo: static/logos/bigger-matrix-mark.svg
     logo-alt: "Bigger Matrix Consulting"
     background: light
+    collapse-below: lg
     left:
-      - href: index.qmd
-        text: Home
       - href: services.qmd
         text: Services
+      - href: work.qmd
+        text: Work
+      - href: workshops.qmd
+        text: Workshops
       - href: about.qmd
         text: About
       - text: Academic Profile
@@ -53,7 +56,7 @@ website:
     center: |
       An independent practice, not affiliated with or endorsed by any university.
     right: |
-      [Services](/services.qmd) | [Contact](/contact.qmd) | [Substack](https://biggermatrix.substack.com)
+      [Services](/services.qmd) | [Work](/work.qmd) | [Workshops](/workshops.qmd) | [Contact](/contact.qmd) | [Substack](https://biggermatrix.substack.com)
 
 format:
   html:

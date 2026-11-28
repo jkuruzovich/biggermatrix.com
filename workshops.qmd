@@ -1,0 +1,134 @@
+---
+title: "Workshops"
+pagetitle: "Workshops | Bigger Matrix Consulting"
+description: "Hands-on AI workshops for small business owners, teams, and community organizations."
+format:
+  html:
+    toc: true
+---
+
+::: {.page-content}
+
+# Workshops
+
+Hands-on sessions for people who run and work in small businesses. Nobody watches a slideshow for an hour: participants bring a real task and leave having done it with AI.
+
+Workshops are scheduled on request, for a single business or for a community group.
+
+## How a session runs
+
+::: {.steps}
+
+::: {.step}
+[1]{.step-number}
+
+[See it]{.step-title}
+
+A short, plain-language demonstration using examples from businesses like yours.
+:::
+
+::: {.step}
+[2]{.step-number}
+
+[Try it]{.step-title}
+
+Everyone works on their own task, on their own laptop or phone, with help in the room.
+:::
+
+::: {.step}
+[3]{.step-number}
+
+[Keep it]{.step-title}
+
+You leave with the prompts, templates, and notes you built, ready to use the next day.
+:::
+
+:::
+
+## Topics
+
+::: {.card-grid}
+
+::: {.featured-card}
+[Getting started]{.card-label}
+
+[AI for the Busy Owner]{.card-title}
+
+::: {.card-description}
+What these tools are good at, what they are bad at, and five things you can hand off this week.
+:::
+:::
+
+::: {.featured-card}
+[Customers]{.card-label}
+
+[Faster Replies, Better Follow-Up]{.card-title}
+
+::: {.card-description}
+Drafting emails, quotes, and responses to reviews in your own voice, without sounding like a robot.
+:::
+:::
+
+::: {.featured-card}
+[Operations]{.card-label}
+
+[Taming the Paperwork]{.card-title}
+
+::: {.card-description}
+Summarizing documents, pulling details out of invoices and forms, and building simple checklists and procedures.
+:::
+:::
+
+::: {.featured-card}
+[Marketing]{.card-label}
+
+[Content Without the Agency]{.card-title}
+
+::: {.card-description}
+Planning and drafting posts, product descriptions, and newsletters, and knowing when to edit by hand.
+:::
+:::
+
+::: {.featured-card}
+[Data]{.card-label}
+
+[Questions for Your Spreadsheet]{.card-title}
+
+::: {.card-description}
+Using AI to explore sales and customer records you already have, and checking that the answers are right.
+:::
+:::
+
+::: {.featured-card}
+[Safety]{.card-label}
+
+[Using AI Responsibly]{.card-title}
+
+::: {.card-description}
+What not to paste into a chatbot, how to protect customer information, and how to set simple rules for your staff.
+:::
+:::
+
+:::
+
+## Who it is for
+
+- **Business owners and managers** who want to see what is practical before spending money
+- **Teams** in sales, customer service, operations, or administration
+- **Community hosts** such as chambers of commerce, business associations, libraries, and economic development groups that want a session for their members
+
+No technical background is needed. Topics can be combined or tailored to one industry.
+
+## Who teaches
+
+Sessions are led by [Jason Kuruzovich](/about.qmd), who has taught applied analytics, machine learning, and entrepreneurship to undergraduates, MBA students, and executives for two decades.
+
+---
+
+## Request a workshop
+
+Tell us who the audience is and what they want to be able to do.
+
+[Request a workshop](/contact.qmd){.btn .btn-primary}
+
+:::

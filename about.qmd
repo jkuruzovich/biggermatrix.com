@@ -41,6 +41,8 @@ That mix shapes how I work. I care more about whether a tool saves you an hour a
 
 ## Applied AI work
 
+See the [Work](/work.qmd) page for project examples.
+
 - Led development of a secure, on-premise large language model system for manufacturers who cannot send proprietary data to cloud services
 - Guided many years of capstone and practicum projects in which graduate students solve analytics and AI problems for partner organizations
 - Coauthored award-winning research on reducing bias in machine learning models used for hiring decisions

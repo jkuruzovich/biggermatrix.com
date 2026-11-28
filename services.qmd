@@ -39,6 +39,8 @@ One project, chosen by you, built with you. Typical projects include drafting cu
 - Training for the people who will use it day to day
 
 **Good for:** businesses with a specific bottleneck and no in-house technical staff.
+
+[See examples of past work](/work.qmd)
 :::
 
 ::: {.research-area}
@@ -53,6 +55,8 @@ Practical sessions for owners, managers, and employees. Participants work on the
 - Community workshops for local business groups and associations
 
 **Good for:** teams that want to build lasting skills rather than depend on an outside expert.
+
+[See workshop topics](/workshops.qmd)
 :::
 
 ::: {.research-area}

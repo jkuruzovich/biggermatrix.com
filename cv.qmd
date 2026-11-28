@@ -52,8 +52,20 @@ The full CV, including all publications, presentations, and grants, is available
 
 ### Active Grants
 
-- NSF I-Corps Partner Grant  (2023)
-- RPI Incubator, Empire State Development  (2023)
+- **NSF I-Corps Partner Grant**, Principal Investigator, $699,983 (funded 2023)
+- **RPI Incubator**, Empire State Development, Principal Investigator, $624,975 (funded 2023)
+- **Hemp Retrofit Siding**, NYSERDA, Co-Investigator, $1,284,854 (awarded 2025, under negotiation with sponsor)
+
+### Professional Service
+
+- Editorial Board, IEEE Transactions on Engineering Management
+- Minitrack Chair, AI and Digital Discrimination, Hawaii International Conference on System Sciences
+- Associate Editor, International Conference on Information Systems (multiple years)
+- Program Committee, Conference on Information Systems and Technology (2025)
+
+### Doctoral Advising
+
+Chair or co-chair for seven Ph.D. students at the Lally School of Management, with service on additional doctoral committees in computer science and interdisciplinary science.
 
 
 :::

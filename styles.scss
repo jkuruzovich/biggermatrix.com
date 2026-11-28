@@ -45,7 +45,7 @@ body {
   .nav-link {
     color: $text-muted !important;
     font-weight: 500;
-    padding: 0.5rem 1rem !important;
+    padding: 0.5rem 0.7rem !important;
     transition: color 0.2s ease;
 
     &:hover {
@@ -627,4 +627,41 @@ blockquote {
   .cta-band {
     padding: 3rem 1rem;
   }
+}
+
+// Case studies (Work page)
+.case-study {
+  background: white;
+  border: 1px solid $border-color;
+  border-radius: 8px;
+  padding: 1.75rem;
+  margin-bottom: 1.5rem;
+
+  .case-sector {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: $accent;
+    margin-bottom: 0.25rem;
+  }
+
+  h3 {
+    margin-top: 0.25rem;
+    color: $primary;
+    text-wrap: balance;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+    padding: 0.75rem 1rem;
+    background: $light-bg;
+    border-left: 4px solid $accent;
+    border-radius: 0 6px 6px 0;
+  }
+}
+
+.page-content .steps {
+  margin-bottom: 1rem;
 }

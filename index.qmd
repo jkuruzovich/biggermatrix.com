@@ -65,7 +65,7 @@ Working side by side with you and your staff to set up AI in the tools you alrea
 Practical sessions that leave owners and employees able to use AI on their own, built on two decades of teaching applied analytics.
 :::
 
-[Learn more](/services.qmd#workshops)
+[See workshop topics](/workshops.qmd)
 :::
 
 ::: {.featured-card}
@@ -154,7 +154,7 @@ experience building AI systems that run inside an organization's own walls when 
 
 :::
 
-Bigger Matrix Consulting is led by [Jason Kuruzovich](/about.qmd), a professor of business analytics and information technology.
+Bigger Matrix Consulting is led by [Jason Kuruzovich](/about.qmd), a professor of business analytics and information technology. [See examples of the work](/work.qmd).
 
 :::
 :::

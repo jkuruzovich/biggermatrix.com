@@ -1,6 +1,7 @@
 ---
 title: "Contact"
-pagetitle: "Contact | Jason Kuruzovich"
+pagetitle: "Contact | Bigger Matrix Consulting"
+description: "Get in touch with Bigger Matrix Consulting about AI assessments, implementation projects, and workshops."
 format:
   html:
     toc: false
@@ -8,56 +9,24 @@ format:
 
 ::: {.page-content}
 
-## Get in Touch
+# Get in touch
 
-I welcome inquiries about research collaborations, speaking opportunities, student advising, and industry partnerships.
+Tell us a little about your business and what you would like help with.
 
-**Email:** kuruzj at rpi.edu
+::: {.contact-form}
+<iframe src="https://tally.so/embed/GelbYk?alignLeft=1&hideTitle=1&transparentBackground=1" width="100%" height="520" frameborder="0" marginheight="0" marginwidth="0" title="Bigger Matrix Consulting inquiry"></iframe>
+:::
 
-**Office:**
-Pittsburgh Building, Room 2206
-Lally School of Management
-Rensselaer Polytechnic Institute
-110 8th Street
-Troy, NY 12180
+## Other ways to connect
 
----
+- **Email:** [jason@biggermatrix.com](mailto:jason@biggermatrix.com)
+- **LinkedIn:** [Jason Kuruzovich](https://www.linkedin.com/in/jasonkuruzovich/){target="_blank"}
+- **Location:** New York's Capital Region, working with businesses in person and remotely
 
-## Connect Online
+## Stay in the loop
 
-- **[Bigger Matrix on Substack](https://biggermatrix.substack.com){target="_blank"}** -- Thoughts on AI, analytics, entrepreneurship, and the intersection of technology and business.
-- **[LinkedIn](https://www.linkedin.com/in/jasonkuruzovich/){target="_blank"}** -- Connect professionally and stay updated on research, teaching, and industry activities.
+The Bigger Matrix newsletter covers practical AI, analytics, and entrepreneurship.
 
----
-
-## For Students
-
-**Prospective Ph.D. Students:**
-I actively collaborate with doctoral students interested in research at the intersection of AI, digital platforms, and organizational outcomes. Please apply to the [Lally School Ph.D. in Management program](https://lally.rpi.edu/programs/phd-management-stem-designated) directly, but feel free to reach out to talk research.
-
-**Current RPI Students:**
-Office hours are by appointment. Please email to schedule a meeting to discuss course material, research opportunities, or career advice.
-
-**Capstone/Practicum Projects:**
-If your company is interested in partnering on a capstone or MBA practicum project, please reach out to discuss potential collaborations.
-
----
-
-## For Industry Partners
-
-I actively collaborate with companies on:
-
-- **Applied research projects** in AI, analytics, and digital transformation
-- **Student capstone projects** matching graduate students with real business challenges
-- **NSF I-Corps** customer discovery and commercialization support
-
-
----
-
-## Institutional Links
-- [NSF I-Corps](https://severinocenter.rpi.edu/support/i-want-learn/nsf-innovation-corps-i-corps-program)
-- [Lally School of Management](https://lallyschool.rpi.edu/)
-- [Rensselaer Polytechnic Institute](https://rpi.edu/)
-
+<iframe src="https://biggermatrix.substack.com/embed" title="Subscribe to the Bigger Matrix newsletter" width="100%" height="320" style="border:1px solid #e2e8f0; border-radius:8px; background:white; max-width:480px;" frameborder="0" scrolling="no"></iframe>
 
 :::

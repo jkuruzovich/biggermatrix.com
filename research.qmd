@@ -91,6 +91,18 @@ Information Systems Research, 19(2), 182-201, 2008
 
 ::: {.publication}
 ::: {.pub-title}
+A Layered Needs-Affordances-Features Approach to Advancing Artificial Intelligence Fairness in Hiring Systems
+:::
+::: {.pub-authors}
+Arhin, K., Hickman, L., **Kuruzovich, J.**
+:::
+::: {.pub-venue}
+Journal of the Association for Information Systems, 27(4), 846-876, 2026
+:::
+:::
+
+::: {.publication}
+::: {.pub-title}
 Whither Bias Goes, I Will Go: An Integrative, Systematic Review of Algorithmic Bias Mitigation
 :::
 ::: {.pub-authors}
@@ -179,8 +191,6 @@ Organizational Behavior and Human Decision Processes, 105(1), 52-66, 2008
 
 ## Working Papers & Papers Under Review
 
-- **Arhin, K., Hickman, L., & Kuruzovich, J.** "You Don't Sound Black: Codeswitching, AI, and the Use of HR Platforms in Candidate Selection." *3rd Round at JAIS*
-
 - **Zandvakili, R., Kuruzovich, J., An, J., Liu, J., Liu, D.** "Onboarding Players via Bots? A Field Experiment in a Team-based Competitive Multiplayer Game." *Revise and Resubmit at Information Systems Research*
 
 - **Arhin, K., Kuruzovich, J., Hickman, L.** "Learning from Exemplar Answers: Improving Algorithmic Fairness in Personnel Selection Through Loose Coupling." *(Best Paper Award, INFORMS CIST Conference)*
@@ -191,6 +201,6 @@ Organizational Behavior and Human Decision Processes, 105(1), 52-66, 2008
 
 ## Full CV
 
-For a complete list of publications, presentations, and grants, please [download my CV](/static/1_cv_kuruzovich_2025_12_v3.pdf).
+For a complete list of publications, presentations, and grants, see the [CV page](/cv.qmd).
 
 :::

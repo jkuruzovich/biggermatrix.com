@@ -1,5 +1,6 @@
 ---
-pagetitle: "Jason Kuruzovich | Business Analytics & AI"
+pagetitle: "Bigger Matrix Consulting | Practical AI for Growing Businesses"
+description: "Practical AI consulting for small and mid-sized businesses, led by a professor with two decades of applied AI and entrepreneurship experience."
 format:
   html:
     toc: false
@@ -7,28 +8,18 @@ format:
 
 ::: {.hero-section}
 ::: {.container}
-::: {.two-column}
-
-![](static/profile.JPG){.profile-image fig-alt="Jason Kuruzovich"}
-
 ::: {.hero-content}
-[Jason Kuruzovich]{.hero-title}
+[Bigger Matrix Consulting]{.hero-eyebrow}
 
-[Associate Professor of Business Analytics]{.hero-subtitle}
-
-[Lally School of Management | Rensselaer Polytechnic Institute]{.hero-affiliation}
+[Practical AI for businesses that have work to do]{.hero-title}
 
 ::: {.hero-description}
-I research how artificial intelligence and digital technologies transform organizations, markets, and society. My work integrates perspectives from information systems, economics, and data science to advance understanding of AI fairness, digital platforms, and entrepreneurship ecosystems.
-
-Currently serving as Area Head for Information Technology and Web Science and Principal Investigator for the NSF I-Corps Program at RPI.
+Bigger Matrix Consulting helps small and mid-sized businesses put AI to work on real problems: answering customers faster, cutting paperwork, and making better use of the data they already have. No jargon, no technical background needed.
 :::
 
-::: {style="margin-top: 1.5rem;"}
-[View Research](/research.qmd){.btn .btn-primary style="margin-right: 0.75rem;"}
-[Download CV](/static/1_cv_kuruzovich_2025_12_v3.pdf){.btn .btn-outline}
-:::
-
+::: {.hero-actions}
+[Start a conversation](/contact.qmd){.btn .btn-primary}
+[See services](/services.qmd){.btn .btn-outline}
 :::
 :::
 :::
@@ -37,80 +28,56 @@ Currently serving as Area Head for Information Technology and Web Science and Pr
 ::: {.featured-section}
 ::: {.container}
 
-[Featured Work]{.section-title}
+[What we do]{.section-title}
 
 ::: {.card-grid}
 
 ::: {.featured-card}
-[Award-Winning Research]{.card-label}
+[Assess]{.card-label}
 
-[Reducing Subgroup Differences in Personnel Selection Through Machine Learning]{.card-title}
+[AI Readiness Assessment]{.card-title}
 
 ::: {.card-description}
-Demonstrates how oversampling techniques can mitigate algorithmic bias in applicant selection models. Received the 2025 Personnel Psychology Best Paper Award and SIOP Jeanneret Award.
+A plain-language review of where AI can save time or money in your business, ranked by effort and payoff, so you know what to do first.
 :::
 
-[Read More](/research.qmd)
+[Learn more](/services.qmd#assessment)
 :::
 
 ::: {.featured-card}
-[Current Project]{.card-label}
+[Build]{.card-label}
 
-[ChatMFG: Secure LLMs for Manufacturing]{.card-title}
+[Hands-On Implementation]{.card-title}
 
 ::: {.card-description}
-Building secure, on-premise large language model solutions for manufacturers who cannot expose proprietary data to cloud platforms. Developed through RPI's Center for Smart Convergent Manufacturing Systems.
+Working side by side with you and your staff to set up AI in the tools you already use, on a project you choose.
 :::
 
-[Learn More](/projects.qmd)
+[Learn more](/services.qmd#implementation)
 :::
 
 ::: {.featured-card}
-[NSF I-Corps]{.card-label}
+[Teach]{.card-label}
 
-[Entrepreneurship & Innovation at RPI]{.card-title}
+[Workshops & Team Training]{.card-title}
 
 ::: {.card-description}
-Leading the NSF I-Corps program at RPI, helping researchers commercialize innovations through customer discovery and lean startup methodology. Over $700K in active funding.
+Practical sessions that leave owners and employees able to use AI on their own, built on two decades of teaching applied analytics.
 :::
 
-[Explore Program](/teaching.qmd#i-corps)
+[Learn more](/services.qmd#workshops)
 :::
 
 ::: {.featured-card}
-[Teaching]{.card-label}
+[Protect]{.card-label}
 
-[Applied Machine Learning & Analytics]{.card-title}
-
-::: {.card-description}
-Teaching courses that bridge technical rigor with strategic insight, from Introduction to Machine Learning Applications to MBA Practicum projects with industry partners.
-:::
-
-[View Courses](/teaching.qmd)
-:::
-
-::: {.featured-card}
-[Research Stream]{.card-label}
-
-[Algorithmic Bias & AI Fairness]{.card-title}
+[Responsible AI Review]{.card-title}
 
 ::: {.card-description}
-Investigating how AI systems can both encode and mitigate bias in organizational decision-making, with publications in top journals including Personnel Psychology and Journal of Applied Psychology.
+A check on privacy, security, and fairness before AI touches customers, employees, or sensitive data.
 :::
 
-[Explore Research](/research.qmd#ai-fairness)
-:::
-
-::: {.featured-card}
-[Newsletter]{.card-label}
-
-[Bigger Matrix on Substack]{.card-title}
-
-::: {.card-description}
-Thoughts on AI, analytics, entrepreneurship, and the intersection of technology and business. Subscribe for insights from the frontier of applied AI research.
-:::
-
-[Subscribe](https://biggermatrix.substack.com){target="_blank"}
+[Learn more](/services.qmd#responsible-ai)
 :::
 
 :::
@@ -118,30 +85,86 @@ Thoughts on AI, analytics, entrepreneurship, and the intersection of technology 
 :::
 :::
 
-::: {.featured-section style="background: #f7fafc;"}
+::: {.featured-section .alt-section}
 ::: {.container}
 
-[Recent Recognition]{.section-title}
+[How it works]{.section-title}
 
-::: {.award-badge}
-2025 Personnel Psychology Best Paper Award
+::: {.steps}
+
+::: {.step}
+[1]{.step-number}
+
+[Talk]{.step-title}
+
+A short conversation about your business, what slows you down, and what you would like to be different.
 :::
 
-::: {.award-badge}
-2025 SIOP Jeanneret Award
+::: {.step}
+[2]{.step-number}
+
+[Pick one project]{.step-title}
+
+We choose a single, concrete problem where AI can make a visible difference, and agree on what done looks like.
 :::
 
-::: {.award-badge}
-2023 CIST Best Paper Award
+::: {.step}
+[3]{.step-number}
+
+[Build it together]{.step-title}
+
+The work happens with you and your team, so the skills stay in your business after the project ends.
 :::
 
-::: {.award-badge}
-2018 Lally School Best Paper Award
 :::
 
-::: {.award-badge}
-2009 ISR Best Published Paper Award
+:::
 :::
 
+::: {.featured-section}
+::: {.container}
+
+[Why Bigger Matrix]{.section-title}
+
+::: {.card-grid}
+
+::: {.proof-point}
+[20 years]{.proof-figure}
+
+of applied AI and analytics work with organizations, from early-stage startups to large enterprises.
+:::
+
+::: {.proof-point}
+[10 years]{.proof-figure}
+
+directing a university entrepreneurship center and helping founders turn ideas into working businesses.
+:::
+
+::: {.proof-point}
+[Award-winning]{.proof-figure}
+
+research on making AI systems fair, published in leading management and psychology journals.
+:::
+
+::: {.proof-point}
+[Secure by design]{.proof-figure}
+
+experience building AI systems that run inside an organization's own walls when data cannot leave.
+:::
+
+:::
+
+Bigger Matrix Consulting is led by [Jason Kuruzovich](/about.qmd), a professor of business analytics and information technology.
+
+:::
+:::
+
+::: {.cta-band}
+::: {.container}
+[Not sure where AI fits in your business?]{.cta-title}
+
+Tell us what you are working on and we will tell you honestly whether AI can help.
+
+[Get in touch](/contact.qmd){.btn .btn-light}
 :::
 :::

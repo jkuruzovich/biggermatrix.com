@@ -8,9 +8,11 @@ format:
 
 ::: {.page-content}
 
-## Download
+## Full CV
 
-[Download Full CV (PDF)](/static/1_cv_kuruzovich_2025_12_v3.pdf){.btn .btn-primary style="margin-bottom: 2rem;"}
+The full CV, including all publications, presentations, and grants, is available on request.
+
+[Request Full CV](/contact.qmd){.btn .btn-primary style="margin-bottom: 2rem;"}
 
 ---
 
@@ -20,9 +22,9 @@ format:
 
 **Rensselaer Polytechnic Institute**
 
+- **Full Professor of Business Analytics and Information Technology**, Lally School of Management (June 2026 -- Present)
 - **Area Head**, Information Technology and Web Science (July 2025 -- Present)
 - **Area Head**, Information Systems, Operations, Supply Chain, Marketing, Business Economics, and Business Analytics (July 2024 -- Present)
-- **Associate Professor of Business Analytics** (Tenured), Lally School of Management (June 2013 -- Present)
 - **Principal Investigator**, NSF I-Corps Program at RPI (February 2016 -- Present)
 
 ### Education
@@ -44,7 +46,7 @@ format:
 
 ### Publications Summary
 
-- **19 peer-reviewed journal articles** in outlets including Management Science, Information Systems Research, MIS Quarterly, Journal of Marketing, Journal of Applied Psychology, and Personnel Psychology
+- **20 peer-reviewed journal articles** in outlets including Management Science, Information Systems Research, MIS Quarterly, Journal of Marketing, Journal of Applied Psychology, Personnel Psychology, and Journal of the Association for Information Systems
 - **13+ conference proceedings** at major venues (HICSS, AMCIS, ECIS, CIST)
 - **5 computer science conference papers** at IEEE and ACM venues
 

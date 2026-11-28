@@ -1,0 +1,80 @@
+---
+title: "Services"
+pagetitle: "Services | Bigger Matrix Consulting"
+description: "AI readiness assessments, hands-on implementation, workshops and team training, and responsible-AI reviews for small and mid-sized businesses."
+format:
+  html:
+    toc: true
+---
+
+::: {.page-content}
+
+# Services
+
+Every engagement starts with your business, not with a technology. The aim is a working result your team understands and can keep running.
+
+::: {.research-area}
+### AI Readiness Assessment {#assessment}
+
+A structured look at how your business runs today and where AI can realistically help.
+
+**What you get:**
+
+- A short list of opportunities, ranked by effort and expected payoff
+- A recommendation on which tools fit your size, budget, and data
+- A clear first project, with the steps needed to start it
+
+**Good for:** owners who keep hearing about AI and want a straight answer on what is worth doing.
+:::
+
+::: {.research-area}
+### Hands-On Implementation {#implementation}
+
+One project, chosen by you, built with you. Typical projects include drafting customer replies, summarizing documents, organizing records, building an internal question-answering assistant, or automating a repetitive reporting task.
+
+**What you get:**
+
+- A working solution inside the tools you already use
+- Written instructions your staff can follow
+- Training for the people who will use it day to day
+
+**Good for:** businesses with a specific bottleneck and no in-house technical staff.
+:::
+
+::: {.research-area}
+### Workshops & Team Training {#workshops}
+
+Practical sessions for owners, managers, and employees. Participants work on their own tasks, with their own examples, and leave with something they can use the next morning.
+
+**Formats:**
+
+- Introductory sessions for teams new to AI
+- Role-specific sessions for sales, operations, finance, or customer service
+- Community workshops for local business groups and associations
+
+**Good for:** teams that want to build lasting skills rather than depend on an outside expert.
+:::
+
+::: {.research-area}
+### Responsible AI Review {#responsible-ai}
+
+A review of an AI tool or process before it affects customers, employees, or sensitive information. It draws on peer-reviewed research into algorithmic bias and fairness.
+
+**What you get:**
+
+- A check on what data the tool sees and where that data goes
+- An assessment of fairness risks in hiring, pricing, or customer decisions
+- Options for keeping confidential data inside your own systems
+
+**Good for:** businesses in regulated fields, or any business using AI in decisions about people.
+:::
+
+---
+
+## Start with a conversation
+
+There is no cost to talk through what you have in mind.
+
+[Get in touch](/contact.qmd){.btn .btn-primary}
+
+:::

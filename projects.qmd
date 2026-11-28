@@ -14,7 +14,7 @@ ChatMFG addresses a critical gap in AI adoption for manufacturers who recognize 
 
 The platform enables manufacturers to deploy advanced LLM capabilities entirely within their own secure environments, featuring manufacturing-optimized models, retrieval-augmented generation (RAG) for proprietary documents, and human-in-the-loop fine-tuning.
 
-Developed in collaboration with RPI's Center for Smart Convergent Manufacturing Systems (CSCMS) and industry partner Sono-Tek Corporation.
+Developed in collaboration with RPI's Center for Smart Convergent Manufacturing Systems (CSCMS) and a manufacturing industry partner.
 
 ---
 
@@ -29,10 +29,10 @@ Developed in collaboration with RPI's Center for Smart Convergent Manufacturing 
 Through my teaching and research, I maintain active collaborations with companies across multiple sectors:
 
 **Analytics & AI -- Enterprise Partners:**
-Amazon, Credit Suisse, Invesco, GlobalFoundries, Johnson & Johnson, CDPHP
+Organizations in e-commerce, financial services, semiconductor manufacturing, healthcare, and health insurance
 
 **Startups -- Emerging Technology:**
-Velan Studios, ACV Auctions, P1ston, BQP, Mind Genomics, Defacto Global
+Ventures in game development, online auto auctions, supply chain software, quantum-inspired optimization, and market research
 
 **Research Centers -- Academic Partnerships:**
 Center for Smart Convergent Manufacturing Systems (CSCMS), NYS Center of Excellence in Data Science

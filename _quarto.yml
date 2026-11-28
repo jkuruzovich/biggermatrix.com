@@ -10,27 +10,33 @@ project:
     - "CNAME"
 
 website:
-  title: "Jason Kuruzovich"
-  description: "Associate Professor of Business Analytics at RPI | AI, Digital Platforms, Entrepreneurship"
+  title: "Bigger Matrix Consulting"
+  description: "Practical AI consulting for small and mid-sized businesses: readiness assessments, hands-on implementation, team workshops, and responsible-AI reviews."
   site-url: https://biggermatrix.com
-  favicon: static/logos/RPI_Logo_Binary_1.png
+  favicon: static/logos/bigger-matrix-mark.svg
 
   navbar:
-    logo: static/logos/RPI_Logo_Binary_1.png
+    title: "Bigger Matrix"
+    logo: static/logos/bigger-matrix-mark.svg
+    logo-alt: "Bigger Matrix Consulting"
     background: light
     left:
       - href: index.qmd
         text: Home
+      - href: services.qmd
+        text: Services
       - href: about.qmd
         text: About
-      - href: research.qmd
-        text: Research
-      - href: teaching.qmd
-        text: Teaching
-      - href: projects.qmd
-        text: Projects
-      - href: cv.qmd
-        text: CV
+      - text: Academic Profile
+        menu:
+          - href: research.qmd
+            text: Research
+          - href: teaching.qmd
+            text: Teaching
+          - href: projects.qmd
+            text: Projects
+          - href: cv.qmd
+            text: CV
       - href: contact.qmd
         text: Contact
     right:
@@ -43,11 +49,11 @@ website:
 
   page-footer:
     left: |
-      &copy; 2025 Jason Kuruzovich
+      &copy; 2026 Bigger Matrix Consulting
     center: |
-      [Lally School of Management](https://lallyschool.rpi.edu/) | [Rensselaer Polytechnic Institute](https://rpi.edu/)
+      An independent practice, not affiliated with or endorsed by any university.
     right: |
-      Built with [Quarto](https://quarto.org/)
+      [Services](/services.qmd) | [Contact](/contact.qmd) | [Substack](https://biggermatrix.substack.com)
 
 format:
   html:

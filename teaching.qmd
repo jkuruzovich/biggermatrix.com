@@ -82,7 +82,7 @@ ITWS
 Quantum-Inspired Optimization (Fall 2025)
 :::
 ::: {.course-description}
-One-credit pilot course developed in collaboration with BQP, engaging students in exploring quantum-inspired optimization. Materials at [quantum.analyticsdojo.com](https://quantum.analyticsdojo.com).
+One-credit pilot course developed in collaboration with an industry partner, engaging students in exploring quantum-inspired optimization. Materials at [quantum.analyticsdojo.com](https://quantum.analyticsdojo.com).
 :::
 :::
 

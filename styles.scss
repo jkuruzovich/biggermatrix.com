@@ -1,9 +1,9 @@
 /*-- scss:defaults --*/
 
-// Colors - Professional academic palette
+// Colors - Bigger Matrix Consulting palette
 $primary: #1a365d;        // Deep navy
 $secondary: #2c5282;      // Lighter navy
-$accent: #c53030;         // RPI red accent
+$accent: #0f766e;         // Teal accent
 $light-bg: #f7fafc;       // Light gray background
 $text-dark: #1a202c;      // Near black for text
 $text-muted: #4a5568;     // Gray for secondary text
@@ -451,4 +451,180 @@ blockquote {
   margin: 1.5rem 0;
   font-style: italic;
   color: $text-muted;
+}
+
+// ---- Bigger Matrix Consulting additions ----
+
+.navbar .navbar-brand img {
+  height: 34px;
+  width: 34px;
+  max-height: none;
+  margin-right: 0.5rem;
+}
+
+#title-block-header {
+  display: none;
+}
+
+.navbar .dropdown-item {
+  font-weight: 500;
+  color: $text-muted;
+
+  &:hover, &:focus {
+    color: $primary;
+    background: $light-bg;
+  }
+}
+
+.hero-section {
+  .hero-content {
+    max-width: 820px;
+  }
+
+  .hero-eyebrow {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: $accent;
+    margin-bottom: 1rem;
+  }
+
+  .hero-title {
+    display: block;
+    text-wrap: balance;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 2rem;
+  }
+}
+
+.featured-card .card-label,
+.featured-card .card-title {
+  display: block;
+}
+
+.featured-card > p:last-child a {
+  color: $accent;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.alt-section {
+  background: $light-bg;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+.step {
+  color: $text-muted;
+
+  .step-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 50%;
+    background: $primary;
+    color: white;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+  }
+
+  .step-title {
+    display: block;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: $primary;
+  }
+
+  p {
+    margin-bottom: 0.5rem;
+  }
+}
+
+.proof-point {
+  border-left: 4px solid $accent;
+  padding: 0.25rem 0 0.25rem 1.25rem;
+  color: $text-muted;
+  font-size: 0.95rem;
+
+  .proof-figure {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: $primary;
+  }
+
+  p {
+    margin-bottom: 0.25rem;
+  }
+}
+
+.featured-section .container > p {
+  margin-top: 2rem;
+  color: $text-muted;
+}
+
+.cta-band {
+  background: $primary;
+  color: white;
+  padding: 4rem 0;
+  text-align: center;
+
+  .cta-title {
+    display: block;
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    text-wrap: balance;
+  }
+
+  p {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 1.1rem;
+  }
+
+  .btn-light {
+    background: white;
+    color: $primary;
+    font-weight: 600;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    margin-top: 0.75rem;
+
+    &:hover {
+      background: $light-bg;
+    }
+  }
+}
+
+.contact-form {
+  background: $light-bg;
+  border: 1px solid $border-color;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1.5rem 0 2.5rem;
+  max-width: 720px;
+}
+
+.about-bio h2 {
+  margin-top: 0;
+}
+
+@media (max-width: 768px) {
+  .cta-band {
+    padding: 3rem 1rem;
+  }
 }

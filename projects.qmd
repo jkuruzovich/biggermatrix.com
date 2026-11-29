@@ -1,6 +1,7 @@
 ---
 title: "Projects"
 pagetitle: "Projects | Jason Kuruzovich"
+description: "Academic and entrepreneurship projects led by Jason Kuruzovich, including secure language models for manufacturing."
 format:
   html:
     toc: true

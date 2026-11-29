@@ -3,43 +3,105 @@
 // Colors - Bigger Matrix Consulting palette
 $primary: #1a365d;        // Deep navy
 $secondary: #2c5282;      // Lighter navy
-$accent: #0f766e;         // Teal accent
-$light-bg: #f7fafc;       // Light gray background
+$accent: #0f766e;         // Teal accent (text on light backgrounds)
+$accent-bright: #2dd4bf;  // Teal accent (on navy)
+$navy-deep: #12263f;      // Darker navy for depth
+$light-bg: #f5f8fb;       // Light background
 $text-dark: #1a202c;      // Near black for text
 $text-muted: #4a5568;     // Gray for secondary text
 $border-color: #e2e8f0;   // Light border
 
 // Typography
+$web-font-path: false;  // Skip the theme's unused Source Sans import; Inter loads from _head.html
 $font-family-sans-serif: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 $font-family-monospace: "JetBrains Mono", "Fira Code", Consolas, monospace;
 $headings-font-weight: 600;
 $body-color: $text-dark;
+$link-color: $primary;
 
-// Spacing
 $spacer: 1rem;
 
 /*-- scss:rules --*/
 
-// Import Inter font
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+// ---------- Base ----------
 
-// Global styles
 body {
   font-family: $font-family-sans-serif;
-  line-height: 1.7;
+  line-height: 1.65;
   color: $text-dark;
+  overflow-wrap: break-word;
 }
 
-// Navigation
+h1, h2, h3, .hero-title, .cta-title {
+  text-wrap: balance;
+  letter-spacing: -0.01em;
+}
+
+p, li {
+  text-wrap: pretty;
+}
+
+a {
+  color: $primary;
+  text-underline-offset: 0.15em;
+
+  &:hover {
+    color: $secondary;
+  }
+}
+
+:focus-visible {
+  outline: 3px solid $accent-bright;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+ul, ol {
+  padding-left: 1.5rem;
+
+  li {
+    margin-bottom: 0.5rem;
+  }
+}
+
+blockquote {
+  border-left: 4px solid $primary;
+  padding-left: 1.5rem;
+  margin: 1.5rem 0;
+  font-style: italic;
+  color: $text-muted;
+}
+
+// Quarto overrides
+#title-block-header,
+.quarto-title,
+.quarto-title-meta {
+  display: none;
+}
+
+main.content {
+  padding-top: 0;
+}
+
+// ---------- Navigation ----------
+
 .navbar {
-  padding: 1rem 2rem;
+  padding: 0.75rem 2rem;
   border-bottom: 1px solid $border-color;
   background: white !important;
 
   .navbar-brand {
-    font-weight: 600;
-    font-size: 1.25rem;
+    font-weight: 700;
+    font-size: 1.15rem;
     color: $primary !important;
+    letter-spacing: -0.01em;
+
+    img {
+      height: 34px;
+      width: 34px;
+      max-height: none;
+      margin-right: 0.5rem;
+    }
   }
 
   .nav-link {
@@ -55,87 +117,249 @@ body {
 
   .navbar-nav .nav-link.active {
     color: $primary !important;
+    font-weight: 600;
+  }
+
+  .dropdown-item {
+    font-weight: 500;
+    color: $text-muted;
+
+    &:hover, &:focus {
+      color: $primary;
+      background: $light-bg;
+    }
   }
 }
 
-// Hero section
+// ---------- Buttons ----------
+
+.btn-primary,
+.btn-outline,
+.btn-light {
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary {
+  background: $primary;
+  border: 2px solid $primary;
+  color: white;
+
+  &:hover {
+    background: $navy-deep;
+    border-color: $navy-deep;
+    color: white;
+    box-shadow: 0 6px 18px rgba($primary, 0.25);
+  }
+}
+
+.btn-outline {
+  border: 2px solid $primary;
+  color: $primary;
+  background: transparent;
+
+  &:hover {
+    background: $primary;
+    color: white;
+  }
+}
+
+.btn-light {
+  background: white;
+  border: 2px solid white;
+  color: $primary;
+
+  &:hover {
+    background: $light-bg;
+    border-color: $light-bg;
+    color: $primary;
+  }
+}
+
+// ---------- Home: hero ----------
+
 .hero-section {
-  padding: 5rem 0;
-  background: linear-gradient(135deg, $light-bg 0%, white 100%);
+  position: relative;
+  overflow: hidden;
+  margin-top: 1.5rem;
+  padding: clamp(3rem, 2rem + 5vw, 6rem) clamp(1.5rem, 1rem + 3vw, 4rem);
+  border-radius: 20px;
+  background: linear-gradient(135deg, $primary 0%, $navy-deep 100%);
+  color: white;
+
+  // Dot-matrix motif fading in from the right
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.22) 2px, transparent 2.5px);
+    background-size: 30px 30px;
+    -webkit-mask-image: linear-gradient(to right, transparent 45%, black 100%);
+    mask-image: linear-gradient(to right, transparent 45%, black 100%);
+    pointer-events: none;
+  }
+
+  .container {
+    position: relative;
+  }
+
+  .hero-content {
+    max-width: 46rem;
+  }
+
+  .hero-eyebrow {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: $accent-bright;
+    margin-bottom: 1rem;
+  }
 
   .hero-title {
-    font-size: 3rem;
+    display: block;
+    font-size: clamp(2.1rem, 1.3rem + 3.2vw, 3.6rem);
     font-weight: 700;
-    color: $primary;
-    margin-bottom: 1rem;
-    line-height: 1.2;
-  }
-
-  .hero-subtitle {
-    font-size: 1.5rem;
-    color: $secondary;
-    font-weight: 500;
-    margin-bottom: 0.5rem;
-  }
-
-  .hero-affiliation {
-    font-size: 1.1rem;
-    color: $text-muted;
-    margin-bottom: 1.5rem;
+    line-height: 1.12;
+    color: white;
+    margin-bottom: 1.25rem;
   }
 
   .hero-description {
-    font-size: 1.15rem;
-    color: $text-muted;
-    line-height: 1.8;
-    max-width: 700px;
+    font-size: clamp(1.05rem, 1rem + 0.35vw, 1.25rem);
+    color: rgba(255, 255, 255, 0.86);
+    line-height: 1.7;
+    max-width: 40rem;
+
+    p {
+      margin-bottom: 0;
+    }
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 2rem;
+
+    p {
+      display: contents;
+    }
+
+    .btn-primary {
+      background: white;
+      border-color: white;
+      color: $primary;
+
+      &:hover {
+        background: $accent-bright;
+        border-color: $accent-bright;
+        color: $navy-deep;
+        box-shadow: none;
+      }
+    }
+
+    .btn-outline {
+      border-color: rgba(255, 255, 255, 0.6);
+      color: white;
+
+      &:hover {
+        background: rgba(255, 255, 255, 0.12);
+        border-color: white;
+        color: white;
+      }
+    }
   }
 }
 
-// Featured cards
+// ---------- Home: sections ----------
+
 .featured-section {
-  padding: 4rem 0;
+  padding: clamp(3rem, 2rem + 3vw, 4.5rem) 0;
   background: white;
 
   .section-title {
-    font-size: 1.75rem;
-    font-weight: 600;
-    color: $primary;
-    margin-bottom: 2rem;
-    padding-bottom: 0.5rem;
-    border-bottom: 2px solid $accent;
     display: inline-block;
+    font-size: clamp(1.5rem, 1.3rem + 0.8vw, 1.9rem);
+    font-weight: 700;
+    color: $primary;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid $accent-bright;
+    letter-spacing: -0.01em;
+  }
+
+  .container > p {
+    margin-top: 2rem;
+    color: $text-muted;
   }
 }
 
+.alt-section {
+  background: $light-bg;
+  border-radius: 20px;
+  padding-inline: clamp(1.5rem, 1rem + 3vw, 4rem);
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+// Grids of exactly four items go four-across (then 2x2) instead of 3 + 1
+.card-grid:has(> :nth-child(4):last-child) {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+}
+
 .featured-card {
+  display: flex;
+  flex-direction: column;
   background: white;
   border: 1px solid $border-color;
-  border-radius: 8px;
-  padding: 1.5rem;
+  border-radius: 14px;
+  padding: 1.75rem;
   height: 100%;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 
   &:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+    border-color: rgba($accent, 0.45);
+    box-shadow: 0 12px 32px rgba($primary, 0.1);
   }
 
-  .card-label {
-    font-size: 0.75rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
+  .card-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 10px;
+    background: rgba($accent-bright, 0.16);
     color: $accent;
+    font-size: 1.35rem;
     margin-bottom: 0.5rem;
   }
 
+  .card-label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: $accent;
+    margin-bottom: 0.25rem;
+  }
+
   .card-title {
+    display: block;
     font-size: 1.15rem;
     font-weight: 600;
     color: $primary;
-    margin-bottom: 0.75rem;
-    line-height: 1.4;
+    line-height: 1.35;
   }
 
   .card-description {
@@ -144,21 +368,136 @@ body {
     line-height: 1.6;
   }
 
+  p {
+    margin-bottom: 0.5rem;
+  }
+
   a {
     text-decoration: none;
     color: inherit;
   }
+
+  > p:last-child {
+    margin-top: auto;
+    margin-bottom: 0;
+    padding-top: 0.5rem;
+
+    a {
+      color: $accent;
+      font-weight: 600;
+      font-size: 0.9rem;
+
+      &::after {
+        content: " \2192";
+      }
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
 }
 
-// Page content
+@media (prefers-reduced-motion: no-preference) {
+  .featured-card:hover {
+    transform: translateY(-3px);
+  }
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+.step {
+  color: $text-muted;
+
+  .step-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 50%;
+    background: $primary;
+    color: white;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+  }
+
+  .step-title {
+    display: block;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: $primary;
+  }
+
+  p {
+    margin-bottom: 0.5rem;
+  }
+}
+
+.proof-point {
+  border-left: 4px solid $accent-bright;
+  padding: 0.25rem 0 0.25rem 1.25rem;
+  color: $text-muted;
+  font-size: 0.95rem;
+
+  .proof-figure {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: $primary;
+    letter-spacing: -0.01em;
+  }
+
+  p {
+    margin-bottom: 0.25rem;
+  }
+}
+
+.cta-band {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, $primary 0%, $navy-deep 100%);
+  color: white;
+  padding: clamp(3rem, 2rem + 3vw, 4.5rem) 1.5rem;
+  margin-bottom: 2rem;
+  border-radius: 20px;
+  text-align: center;
+
+  .cta-title {
+    display: block;
+    font-size: clamp(1.4rem, 1.2rem + 1vw, 1.9rem);
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    color: rgba(255, 255, 255, 0.86);
+    font-size: 1.1rem;
+  }
+
+  .btn-light {
+    margin-top: 0.75rem;
+  }
+}
+
+// ---------- Inner pages ----------
+
 .page-content {
-  padding: 3rem 0;
+  padding: clamp(2rem, 1.5rem + 2vw, 3.5rem) 0;
 
   h1 {
-    font-size: 2.25rem;
+    font-size: clamp(2rem, 1.6rem + 1.6vw, 2.75rem);
     color: $primary;
-    margin-bottom: 1.5rem;
     font-weight: 700;
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.75rem;
+    border-bottom: none;
+    background: linear-gradient($accent-bright, $accent-bright) left bottom / 4rem 4px no-repeat;
   }
 
   h2 {
@@ -176,13 +515,122 @@ body {
     margin-bottom: 0.75rem;
     font-weight: 600;
   }
+
+  // Keep running text to a readable line length
+  > p,
+  > ul,
+  > ol {
+    max-width: 70ch;
+  }
+
+  > p:first-of-type {
+    font-size: 1.1rem;
+    color: $text-muted;
+  }
+
+  .steps {
+    margin-bottom: 1rem;
+  }
 }
 
-// Publication list
+.research-area {
+  background: white;
+  border: 1px solid $border-color;
+  border-left: 4px solid $accent-bright;
+  padding: 1.5rem 1.75rem;
+  margin-bottom: 1.5rem;
+  border-radius: 0 12px 12px 0;
+  max-width: 54rem;
+
+  h3 {
+    margin-top: 0;
+    color: $primary;
+  }
+
+  > p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.case-study {
+  background: white;
+  border: 1px solid $border-color;
+  border-radius: 14px;
+  padding: 1.75rem;
+  margin-bottom: 1.5rem;
+  max-width: 54rem;
+
+  .case-sector {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: $accent;
+    background: rgba($accent-bright, 0.16);
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    margin-bottom: 0.25rem;
+  }
+
+  h3 {
+    margin-top: 0.5rem;
+    color: $primary;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+    padding: 0.75rem 1rem;
+    background: $light-bg;
+    border-left: 4px solid $accent-bright;
+    border-radius: 0 8px 8px 0;
+  }
+}
+
+.two-column {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 3rem;
+  align-items: start;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+.profile-image {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 8px 28px rgba($primary, 0.18);
+}
+
+.about-bio {
+  max-width: 62ch;
+
+  h2 {
+    margin-top: 0;
+  }
+}
+
+.contact-form {
+  background: $light-bg;
+  border: 1px solid $border-color;
+  border-radius: 14px;
+  padding: 1.5rem;
+  margin: 1.5rem 0 2.5rem;
+  max-width: 720px;
+}
+
+// ---------- Academic pages ----------
+
 .publication {
   margin-bottom: 1.5rem;
   padding-bottom: 1.5rem;
   border-bottom: 1px solid $border-color;
+  max-width: 54rem;
 
   &:last-child {
     border-bottom: none;
@@ -218,12 +666,12 @@ body {
   }
 }
 
-// Course cards
 .course-card {
   background: $light-bg;
-  border-radius: 8px;
+  border-radius: 12px;
   padding: 1.25rem;
   margin-bottom: 1rem;
+  max-width: 54rem;
 
   .course-code {
     font-size: 0.85rem;
@@ -244,155 +692,6 @@ body {
   }
 }
 
-// Buttons
-.btn-primary {
-  background: $primary;
-  border-color: $primary;
-  padding: 0.75rem 1.5rem;
-  font-weight: 500;
-  border-radius: 6px;
-
-  &:hover {
-    background: darken($primary, 10%);
-    border-color: darken($primary, 10%);
-  }
-}
-
-.btn-outline {
-  border: 2px solid $primary;
-  color: $primary;
-  background: transparent;
-  padding: 0.75rem 1.5rem;
-  font-weight: 500;
-  border-radius: 6px;
-
-  &:hover {
-    background: $primary;
-    color: white;
-  }
-}
-
-// Footer
-.page-footer {
-  background: $light-bg;
-  border-top: 1px solid $border-color;
-  padding: 2rem 0;
-  font-size: 0.9rem;
-  color: $text-muted;
-
-  a {
-    color: $primary;
-    text-decoration: none;
-
-    &:hover {
-      text-decoration: underline;
-    }
-  }
-}
-
-// Research areas
-.research-area {
-  background: white;
-  border: 1px solid $border-color;
-  border-left: 4px solid $primary;
-  padding: 1.5rem;
-  margin-bottom: 1.5rem;
-  border-radius: 0 8px 8px 0;
-
-  h3 {
-    margin-top: 0;
-    color: $primary;
-  }
-}
-
-// Contact info
-.contact-item {
-  display: flex;
-  align-items: flex-start;
-  margin-bottom: 1.5rem;
-
-  .contact-icon {
-    font-size: 1.5rem;
-    color: $primary;
-    margin-right: 1rem;
-    width: 40px;
-    text-align: center;
-  }
-
-  .contact-details {
-    h4 {
-      margin: 0 0 0.25rem 0;
-      font-size: 1rem;
-      font-weight: 600;
-      color: $primary;
-    }
-
-    p, a {
-      margin: 0;
-      color: $text-muted;
-      font-size: 0.95rem;
-    }
-
-    a:hover {
-      color: $primary;
-    }
-  }
-}
-
-// PDF embed
-.pdf-container {
-  width: 100%;
-  height: 800px;
-  border: 1px solid $border-color;
-  border-radius: 8px;
-  overflow: hidden;
-}
-
-// Responsive adjustments
-@media (max-width: 768px) {
-  .hero-section {
-    padding: 3rem 1rem;
-
-    .hero-title {
-      font-size: 2rem;
-    }
-
-    .hero-subtitle {
-      font-size: 1.25rem;
-    }
-  }
-
-  .featured-section {
-    padding: 2rem 1rem;
-  }
-
-  .navbar {
-    padding: 0.75rem 1rem;
-  }
-}
-
-// Quarto overrides
-.quarto-title {
-  display: none;
-}
-
-main.content {
-  padding-top: 0;
-}
-
-.quarto-title-meta {
-  display: none;
-}
-
-// Grid layout for cards
-.card-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 1.5rem;
-  margin-top: 1.5rem;
-}
-
-// Award badge
 .award-badge {
   display: inline-flex;
   align-items: center;
@@ -406,262 +705,51 @@ main.content {
   margin-bottom: 0.5rem;
 }
 
-// Two column layout
-.two-column {
-  display: grid;
-  grid-template-columns: 300px 1fr;
-  gap: 3rem;
-  align-items: start;
+// ---------- Footer ----------
 
-  @media (max-width: 768px) {
-    grid-template-columns: 1fr;
-    gap: 2rem;
-  }
-}
-
-.profile-image {
-  width: 100%;
-  max-width: 280px;
-  border-radius: 8px;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
-}
-
-// Link styles
-a {
-  color: $primary;
-
-  &:hover {
-    color: $secondary;
-  }
-}
-
-// Lists
-ul, ol {
-  padding-left: 1.5rem;
-
-  li {
-    margin-bottom: 0.5rem;
-  }
-}
-
-// Blockquotes
-blockquote {
-  border-left: 4px solid $primary;
-  padding-left: 1.5rem;
-  margin: 1.5rem 0;
-  font-style: italic;
-  color: $text-muted;
-}
-
-// ---- Bigger Matrix Consulting additions ----
-
-.navbar .navbar-brand img {
-  height: 34px;
-  width: 34px;
-  max-height: none;
-  margin-right: 0.5rem;
-}
-
-#title-block-header {
-  display: none;
-}
-
-.navbar .dropdown-item {
-  font-weight: 500;
-  color: $text-muted;
-
-  &:hover, &:focus {
-    color: $primary;
-    background: $light-bg;
-  }
-}
-
-.hero-section {
-  .hero-content {
-    max-width: 820px;
-  }
-
-  .hero-eyebrow {
-    display: block;
-    font-size: 0.85rem;
-    font-weight: 600;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
-    color: $accent;
-    margin-bottom: 1rem;
-  }
-
-  .hero-title {
-    display: block;
-    text-wrap: balance;
-  }
-
-  .hero-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.75rem;
-    margin-top: 2rem;
-  }
-}
-
-.featured-card .card-label,
-.featured-card .card-title {
-  display: block;
-}
-
-.featured-card > p:last-child a {
-  color: $accent;
-  font-weight: 600;
+.nav-footer {
+  background: $navy-deep;
+  border-top: none;
+  padding: 2rem 1.5rem;
   font-size: 0.9rem;
-}
+  color: rgba(255, 255, 255, 0.75);
 
-.alt-section {
-  background: $light-bg;
-}
+  .nav-footer-left,
+  .nav-footer-center,
+  .nav-footer-right {
+    color: rgba(255, 255, 255, 0.75);
+  }
 
-.steps {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 2rem;
-  margin-top: 1.5rem;
-}
+  p {
+    margin-bottom: 0;
+  }
 
-.step {
-  color: $text-muted;
-
-  .step-number {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 2.25rem;
-    height: 2.25rem;
-    border-radius: 50%;
-    background: $primary;
+  a {
     color: white;
-    font-weight: 600;
-    margin-bottom: 0.75rem;
-  }
-
-  .step-title {
-    display: block;
-    font-size: 1.15rem;
-    font-weight: 600;
-    color: $primary;
-  }
-
-  p {
-    margin-bottom: 0.5rem;
-  }
-}
-
-.proof-point {
-  border-left: 4px solid $accent;
-  padding: 0.25rem 0 0.25rem 1.25rem;
-  color: $text-muted;
-  font-size: 0.95rem;
-
-  .proof-figure {
-    display: block;
-    font-size: 1.5rem;
-    font-weight: 700;
-    color: $primary;
-  }
-
-  p {
-    margin-bottom: 0.25rem;
-  }
-}
-
-.featured-section .container > p {
-  margin-top: 2rem;
-  color: $text-muted;
-}
-
-.cta-band {
-  background: $primary;
-  color: white;
-  padding: 4rem 0;
-  text-align: center;
-
-  .cta-title {
-    display: block;
-    font-size: 1.75rem;
-    font-weight: 600;
-    margin-bottom: 0.5rem;
-    text-wrap: balance;
-  }
-
-  p {
-    color: rgba(255, 255, 255, 0.85);
-    font-size: 1.1rem;
-  }
-
-  .btn-light {
-    background: white;
-    color: $primary;
-    font-weight: 600;
-    padding: 0.75rem 1.5rem;
-    border-radius: 6px;
-    margin-top: 0.75rem;
+    text-decoration: none;
 
     &:hover {
-      background: $light-bg;
+      color: $accent-bright;
+      text-decoration: underline;
     }
   }
 }
 
-.contact-form {
-  background: $light-bg;
-  border: 1px solid $border-color;
-  border-radius: 8px;
-  padding: 1.5rem;
-  margin: 1.5rem 0 2.5rem;
-  max-width: 720px;
-}
-
-.about-bio h2 {
-  margin-top: 0;
-}
+// ---------- Small screens ----------
 
 @media (max-width: 768px) {
+  .navbar {
+    padding: 0.6rem 1rem;
+  }
+
+  .hero-section,
+  .alt-section,
   .cta-band {
-    padding: 3rem 1rem;
-  }
-}
-
-// Case studies (Work page)
-.case-study {
-  background: white;
-  border: 1px solid $border-color;
-  border-radius: 8px;
-  padding: 1.75rem;
-  margin-bottom: 1.5rem;
-
-  .case-sector {
-    display: inline-block;
-    font-size: 0.75rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    color: $accent;
-    margin-bottom: 0.25rem;
+    border-radius: 14px;
   }
 
-  h3 {
-    margin-top: 0.25rem;
-    color: $primary;
-    text-wrap: balance;
+  .hero-section::before {
+    -webkit-mask-image: linear-gradient(to bottom, transparent 55%, black 100%);
+    mask-image: linear-gradient(to bottom, transparent 55%, black 100%);
   }
-
-  p:last-child {
-    margin-bottom: 0;
-    padding: 0.75rem 1rem;
-    background: $light-bg;
-    border-left: 4px solid $accent;
-    border-radius: 0 6px 6px 0;
-  }
-}
-
-.page-content .steps {
-  margin-bottom: 1rem;
 }

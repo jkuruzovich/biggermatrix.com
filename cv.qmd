@@ -1,6 +1,7 @@
 ---
 title: "Curriculum Vitae"
 pagetitle: "CV | Jason Kuruzovich"
+description: "Positions, education, honors, publications summary, and grants for Jason Kuruzovich."
 format:
   html:
     toc: false

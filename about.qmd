@@ -1,6 +1,6 @@
 ---
 title: "About"
-pagetitle: "About | Bigger Matrix Consulting"
+pagetitle: "About Jason Kuruzovich"
 description: "Bigger Matrix Consulting is led by Jason Kuruzovich, a professor of business analytics and information technology with two decades of applied AI experience."
 format:
   html:
@@ -13,7 +13,12 @@ format:
 
 ::: {.two-column}
 
-![](static/profile.JPG){.profile-image fig-alt="Jason Kuruzovich"}
+```{=html}
+<picture>
+  <source type="image/webp" srcset="static/profile-560.webp">
+  <img class="profile-image" src="static/profile-560.jpg" alt="Jason Kuruzovich" width="560" height="840" fetchpriority="high">
+</picture>
+```
 
 ::: {.about-bio}
 

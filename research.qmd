@@ -1,6 +1,7 @@
 ---
 title: "Research"
 pagetitle: "Research | Jason Kuruzovich"
+description: "Research by Jason Kuruzovich on applied AI and algorithmic fairness, digital platforms, and entrepreneurship ecosystems."
 format:
   html:
     toc: true

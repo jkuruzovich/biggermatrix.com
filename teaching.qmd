@@ -1,6 +1,7 @@
 ---
 title: "Teaching"
 pagetitle: "Teaching | Jason Kuruzovich"
+description: "Courses taught by Jason Kuruzovich in machine learning, business analytics, and entrepreneurship."
 format:
   html:
     toc: true

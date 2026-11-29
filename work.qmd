@@ -1,6 +1,6 @@
 ---
 title: "Work"
-pagetitle: "Work | Bigger Matrix Consulting"
+pagetitle: "Applied AI Work"
 description: "Selected applied AI projects in manufacturing, hiring, healthcare, gaming, and online marketplaces."
 format:
   html:

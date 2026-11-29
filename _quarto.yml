@@ -14,6 +14,13 @@ website:
   description: "Practical AI consulting for small and mid-sized businesses: readiness assessments, hands-on implementation, team workshops, and responsible-AI reviews."
   site-url: https://biggermatrix.com
   favicon: static/logos/bigger-matrix-mark.svg
+  image: static/og-image.png
+  image-alt: "Bigger Matrix Consulting: practical AI for small and mid-sized businesses"
+  open-graph:
+    site-name: "Bigger Matrix Consulting"
+    locale: en_US
+  twitter-card:
+    card-style: summary_large_image
 
   navbar:
     title: "Bigger Matrix"
@@ -63,6 +70,8 @@ format:
     theme:
       light: [cosmo, styles.scss]
     css: styles.css
+    lang: en
+    include-in-header: _head.html
     toc: false
     page-layout: full
     grid:

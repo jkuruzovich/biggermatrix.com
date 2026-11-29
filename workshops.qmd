@@ -1,6 +1,6 @@
 ---
 title: "Workshops"
-pagetitle: "Workshops | Bigger Matrix Consulting"
+pagetitle: "AI Workshops for Small Businesses"
 description: "Hands-on AI workshops for small business owners, teams, and community organizations."
 format:
   html:

@@ -1,6 +1,6 @@
 ---
 title: "Services"
-pagetitle: "Services | Bigger Matrix Consulting"
+pagetitle: "AI Consulting Services"
 description: "AI readiness assessments, hands-on implementation, workshops and team training, and responsible-AI reviews for small and mid-sized businesses."
 format:
   html:

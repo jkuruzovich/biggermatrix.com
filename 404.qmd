@@ -1,0 +1,18 @@
+---
+title: "Page not found"
+pagetitle: "Page not found"
+format:
+  html:
+    toc: false
+---
+
+::: {.page-content}
+
+# Page not found
+
+That page does not exist or has moved.
+
+[Go to the home page](/index.qmd){.btn .btn-primary}
+[Contact us](/contact.qmd){.btn .btn-outline}
+
+:::

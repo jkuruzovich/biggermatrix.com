@@ -37,16 +37,6 @@ website:
         text: Workshops
       - href: about.qmd
         text: About
-      - text: Academic Profile
-        menu:
-          - href: research.qmd
-            text: Research
-          - href: teaching.qmd
-            text: Teaching
-          - href: projects.qmd
-            text: Projects
-          - href: cv.qmd
-            text: CV
       - href: contact.qmd
         text: Contact
     right:

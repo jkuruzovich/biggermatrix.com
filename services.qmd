@@ -75,6 +75,68 @@ A review of an AI tool or process before it affects customers, employees, or sen
 
 ---
 
+## Packages and pricing {#packages}
+
+Scope and price are agreed in writing before any work starts.
+
+::: {.pricing-grid}
+
+::: {.pricing-card}
+[Assess]{.pricing-label}
+
+[$2.5K – $5K]{.pricing-price}
+
+[About 2 weeks]{.pricing-term}
+
+**AI Readiness Assessment**
+
+[Best for]{.pricing-best}
+
+- Finding where AI is worth it
+- Choosing the right tools
+- Planning a first project
+:::
+
+::: {.pricing-card .pricing-featured}
+[Most common]{.pricing-badge}
+
+[Build]{.pricing-label}
+
+[$10K – $40K]{.pricing-price}
+
+[4 to 8 weeks]{.pricing-term}
+
+**Implementation Project**
+
+[Best for]{.pricing-best}
+
+- One working solution, built with you
+- Staff training and written instructions
+- A responsible-AI check before launch
+:::
+
+::: {.pricing-card}
+[Sustain]{.pricing-label}
+
+[Custom]{.pricing-price}
+
+[Monthly or per session]{.pricing-term}
+
+**Ongoing Advisory & Workshops**
+
+[Best for]{.pricing-best}
+
+- Team workshops and training
+- Ongoing advice as tools change
+- Tuning what is already in place
+:::
+
+:::
+
+[Final pricing depends on scope, the systems involved, the state of your data, and timeline.]{.pricing-note}
+
+---
+
 ## Start with a conversation
 
 There is no cost to talk through what you have in mind.

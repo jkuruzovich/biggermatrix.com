@@ -626,10 +626,10 @@ main.content {
   // Room for the form plus its validation messages, so Submit is never clipped.
   iframe {
     display: block;
-    height: 620px;
+    height: 860px;
 
     @media (max-width: 575.98px) {
-      height: 660px;
+      height: 960px;
     }
   }
 }
@@ -869,4 +869,82 @@ main.content {
 .pricing-card p:has(> .pricing-badge) {
   margin: 0;
   height: 0;
+}
+
+// ---------- Home page: assurances, step deliverables, founder, inquiry form ----------
+.hero-assurances ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.5rem;
+  padding: 0;
+  margin: 1.25rem 0 0;
+
+  li {
+    position: relative;
+    padding-left: 1.4rem;
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.86);
+
+    &::before {
+      content: "\2713";
+      position: absolute;
+      left: 0;
+      color: $accent-bright;
+      font-weight: 700;
+    }
+  }
+}
+
+.step-deliverable {
+  display: block;
+  margin-top: 0.5rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid $border-color;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: $accent;
+}
+
+.founder-block {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+  padding: 1.5rem;
+  background: $light-bg;
+  border: 1px solid $border-color;
+  border-radius: 14px;
+
+  .founder-photo {
+    width: 112px;
+    height: 112px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 20%;
+    flex-shrink: 0;
+  }
+
+  .founder-name {
+    display: block;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: $primary;
+    margin-bottom: 0.35rem;
+  }
+
+  p {
+    max-width: 70ch;
+    margin-bottom: 0.5rem;
+  }
+
+  @media (max-width: 575.98px) {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+.home-contact .contact-form {
+  background: white;
+  margin-bottom: 0;
 }

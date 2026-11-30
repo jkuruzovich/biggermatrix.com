@@ -21,6 +21,11 @@ Bigger Matrix Consulting helps small and mid-sized businesses use AI on real pro
 [Start a conversation](/contact.qmd){.btn .btn-primary}
 [See services](/services.qmd){.btn .btn-outline}
 :::
+
+::: {.hero-assurances}
+- Free first conversation
+- Fixed scope and price in writing
+:::
 :::
 :::
 :::
@@ -106,6 +111,8 @@ A check on privacy, security, and fairness before AI touches customers, employee
 [Talk]{.step-title}
 
 A short conversation about your business, what slows you down, and what you would like to be different.
+
+[You get: an honest view of whether AI can help]{.step-deliverable}
 :::
 
 ::: {.step}
@@ -114,6 +121,8 @@ A short conversation about your business, what slows you down, and what you woul
 [Pick one project]{.step-title}
 
 We choose a single, concrete problem where AI can make a visible difference, and agree on what done looks like.
+
+[You get: a written scope, timeline, and fixed price]{.step-deliverable}
 :::
 
 ::: {.step}
@@ -122,6 +131,8 @@ We choose a single, concrete problem where AI can make a visible difference, and
 [Build it together]{.step-title}
 
 The work happens with you and your team, so the skills stay in your business after the project ends.
+
+[You get: a working solution, written instructions, and trained staff]{.step-deliverable}
 :::
 
 :::
@@ -162,17 +173,40 @@ experience building AI systems that run inside an organization's own walls when 
 
 :::
 
-Bigger Matrix Consulting is led by [Jason Kuruzovich](/about.qmd), a professor of business analytics and information technology. [See examples of the work](/work.qmd).
+::: {.founder-block}
+
+```{=html}
+<picture>
+  <source type="image/webp" srcset="static/profile-560.webp">
+  <img class="founder-photo" src="static/profile-560.jpg" alt="Jason Kuruzovich" width="560" height="840" loading="lazy">
+</picture>
+```
+
+::: {.founder-text}
+[Who you will work with]{.card-label}
+
+[Jason Kuruzovich, Ph.D.]{.founder-name}
+
+Founder of Bigger Matrix Consulting and a professor of business analytics and information technology. Two decades as an engineer, systems consultant, startup founder, and researcher in applied machine learning. Jason leads every engagement personally.
+
+[About Jason](/about.qmd) · [LinkedIn](https://www.linkedin.com/in/jasonkuruzovich/){target="_blank"} · [Examples of the work](/work.qmd)
+:::
+
+:::
 
 :::
 :::
 
-::: {.cta-band}
+::: {.featured-section .alt-section .home-contact}
 ::: {.container}
-[Not sure where AI fits in your business?]{.cta-title}
 
-Tell us what you are working on and we will tell you honestly whether AI can help.
+[Not sure where AI fits in your business?]{.section-title}
 
-[Get in touch](/contact.qmd){.btn .btn-light}
+Tell us what you are working on and we will tell you honestly whether AI can help. Or email [jason@biggermatrix.com](mailto:jason@biggermatrix.com).
+
+::: {.contact-form}
+<iframe src="https://tally.so/embed/GelbYk?alignLeft=1&hideTitle=1&transparentBackground=1" width="100%" height="860" frameborder="0" marginheight="0" marginwidth="0" title="Bigger Matrix Consulting inquiry"></iframe>
+:::
+
 :::
 :::

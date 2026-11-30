@@ -622,6 +622,16 @@ main.content {
   padding: 1.5rem;
   margin: 1.5rem 0 2.5rem;
   max-width: 720px;
+
+  // Room for the form plus its validation messages, so Submit is never clipped.
+  iframe {
+    display: block;
+    height: 620px;
+
+    @media (max-width: 575.98px) {
+      height: 660px;
+    }
+  }
 }
 
 // ---------- Academic pages ----------

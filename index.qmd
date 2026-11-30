@@ -11,10 +11,10 @@ format:
 ::: {.hero-content}
 [Bigger Matrix Consulting]{.hero-eyebrow}
 
-[Practical AI for businesses that have work to do]{.hero-title}
+[Put AI to work in your business]{.hero-title}
 
 ::: {.hero-description}
-Bigger Matrix Consulting helps small and mid-sized businesses put AI to work on real problems: answering customers faster, cutting paperwork, and making better use of the data they already have. No jargon, no technical background needed.
+Bigger Matrix Consulting helps small and mid-sized businesses use AI on real problems: answering customers faster, cutting paperwork, and making better use of the data they already have. No jargon, no technical background needed.
 :::
 
 ::: {.hero-actions}

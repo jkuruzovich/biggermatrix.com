@@ -1,0 +1,110 @@
+---
+title: "Enterprise Solutions"
+pagetitle: "Enterprise AI Solutions"
+description: "Private AI assistants that run inside your own systems, and a governed platform for apps your employees build with AI coding tools."
+format:
+  html:
+    toc: true
+---
+
+::: {.page-content}
+
+# Enterprise Solutions
+
+For larger organizations, two questions come up again and again: how to use AI on confidential information without sending it outside, and how to let employees build with AI tools without losing control of what gets deployed. These two solutions answer them.
+
+::: {.research-area}
+### Private AI Assistant {#private-assistant}
+
+A question-answering assistant over your own documents, policies, and records. It runs on your hardware or in your private cloud, and it cites the source for every answer.
+
+**How it keeps data in and costs down:**
+
+- Your documents are indexed and searched inside your own systems
+- A local model answers most questions, so routine use costs nothing per question
+- Harder questions can be passed to a cloud model, under rules you set
+- Limits on conversation length and answer size, plus a cache for repeated questions
+- Usage is measured per question, so spending is visible before it becomes a bill
+
+**What you get:**
+
+- A working assistant behind your existing sign-in
+- Separate workspaces for teams or departments, each with its own documents
+- A written record of what data the assistant sees and where it goes
+
+**Good for:** organizations with confidential or regulated information, and teams that answer the same questions from the same documents every week.
+:::
+
+::: {.research-area}
+### Internal App Platform {#app-platform}
+
+A governed home for the small applications your employees now build with AI coding tools. People build what they need; the platform makes sure each app is signed in, separated, reviewed, and recorded.
+
+**How it keeps control:**
+
+- One company sign-in for every app, with roles set per app
+- Each app gets its own database and cannot read another's
+- A submission and approval step before anything goes live
+- Automated checks on each app's code before it is deployed
+- An audit log of who approved and changed what
+
+**What you get:**
+
+- The platform running in your own cloud account
+- A starter template and written instructions that AI coding tools follow, so new apps fit the platform from the first line
+- A showcase page where staff can find and request apps
+
+**Good for:** organizations where staff are already building tools on their own, and IT wants that energy pointed somewhere safe.
+
+This solution is offered as a pilot: one team, a handful of apps, and a decision at the end on whether to roll it out.
+:::
+
+---
+
+## How an engagement runs
+
+::: {.steps}
+
+::: {.step}
+[1]{.step-number}
+
+[Assess]{.step-title}
+
+We review your data, systems, and security requirements, and agree on what the pilot must prove.
+
+[You get: a written scope, timeline, and fixed price]{.step-deliverable}
+:::
+
+::: {.step}
+[2]{.step-number}
+
+[Pilot]{.step-title}
+
+We build the solution with one team, inside your systems, and measure how it is used.
+
+[You get: a working system and usage figures]{.step-deliverable}
+:::
+
+::: {.step}
+[3]{.step-number}
+
+[Roll out]{.step-title}
+
+If the pilot earns it, we extend it to more teams and hand over operation to your staff.
+
+[You get: documentation, training, and a support plan]{.step-deliverable}
+:::
+
+:::
+
+Enterprise work is scoped and priced individually. Every engagement includes a [responsible-AI review](/services.qmd#responsible-ai).
+
+---
+
+## Talk it through
+
+Tell us what you are trying to protect and what you would like your people to be able to do.
+
+[Get in touch](/contact.qmd){.btn .btn-primary}
+
+:::

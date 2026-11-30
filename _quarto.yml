@@ -24,7 +24,7 @@ website:
 
   navbar:
     title: "Bigger Matrix"
-    logo: static/logos/bigger-matrix-mark.svg
+    logo: static/logos/bigger-matrix-logo.svg
     logo-alt: "Bigger Matrix Consulting"
     background: light
     collapse-below: lg

@@ -1,15 +1,17 @@
 /*-- scss:defaults --*/
 
-// Colors - Bigger Matrix Consulting palette
-$primary: #1a365d;        // Deep navy
-$secondary: #2c5282;      // Lighter navy
-$accent: #0f766e;         // Teal accent (text on light backgrounds)
-$accent-bright: #2dd4bf;  // Teal accent (on navy)
-$navy-deep: #12263f;      // Darker navy for depth
-$light-bg: #f5f8fb;       // Light background
-$text-dark: #1a202c;      // Near black for text
-$text-muted: #4a5568;     // Gray for secondary text
-$border-color: #e2e8f0;   // Light border
+// Colors - Bigger Matrix Consulting palette (white, ink and bright blue)
+$primary: #176bd0;        // Bright blue: links, buttons, accents
+$secondary: #0f55ad;      // Darker blue for hover states
+$accent: #176bd0;         // Accent text on light backgrounds
+$accent-bright: #4f9cf5;  // Lighter blue for rules and tints
+$sky: #a9d0ff;            // Pale blue for accents on deep blue
+$navy-deep: #0b2d68;      // Deep blue for dark bands
+$ink: #0f172a;            // Headings
+$light-bg: #eff5ff;       // Blue-tinted light background
+$text-dark: #0f172a;      // Body text
+$text-muted: #3d4b66;     // Secondary text (blue-ink, not grey)
+$border-color: #d9e5f8;   // Blue-tinted border
 
 // Typography
 $web-font-path: false;  // Skip the theme's unused Source Sans import; Inter loads from _head.html
@@ -93,12 +95,12 @@ main.content {
   .navbar-brand {
     font-weight: 700;
     font-size: 1.15rem;
-    color: $primary !important;
+    color: $ink !important;
     letter-spacing: -0.01em;
 
     img {
-      height: 34px;
-      width: 34px;
+      height: 38px;
+      width: 38px;
       max-height: none;
       margin-right: 0.5rem;
     }
@@ -138,7 +140,7 @@ main.content {
 .btn-light {
   padding: 0.75rem 1.5rem;
   font-weight: 600;
-  border-radius: 8px;
+  border-radius: 999px;
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
@@ -148,8 +150,8 @@ main.content {
   color: white;
 
   &:hover {
-    background: $navy-deep;
-    border-color: $navy-deep;
+    background: $secondary;
+    border-color: $secondary;
     color: white;
     box-shadow: 0 6px 18px rgba($primary, 0.25);
   }
@@ -185,20 +187,27 @@ main.content {
   overflow: hidden;
   margin-top: 1.5rem;
   padding: clamp(3rem, 2rem + 5vw, 6rem) clamp(1.5rem, 1rem + 3vw, 4rem);
+  border: 1px solid $border-color;
   border-radius: 20px;
-  background: linear-gradient(135deg, $primary 0%, $navy-deep 100%);
-  color: white;
+  background: linear-gradient(180deg, #ffffff 0%, $light-bg 55%, #d6e6fd 100%);
+  color: $ink;
 
-  // Dot-matrix motif fading in from the right
+  // A matrix, written the way a mathematician would, on the right
   &::before {
     content: "";
     position: absolute;
-    inset: 0;
-    background-image: radial-gradient(rgba(255, 255, 255, 0.22) 2px, transparent 2.5px);
-    background-size: 30px 30px;
-    -webkit-mask-image: linear-gradient(to right, transparent 45%, black 100%);
-    mask-image: linear-gradient(to right, transparent 45%, black 100%);
+    top: 50%;
+    right: clamp(2rem, 1rem + 4vw, 5rem);
+    width: 380px;
+    aspect-ratio: 10 / 9;
+    transform: translateY(-50%);
+    background: url("/static/hero-matrix.svg") center / contain no-repeat;
     pointer-events: none;
+    display: none;
+
+    @media (min-width: 1200px) {
+      display: block;
+    }
   }
 
   .container {
@@ -206,7 +215,11 @@ main.content {
   }
 
   .hero-content {
-    max-width: 46rem;
+    max-width: 44rem;
+
+    @media (min-width: 1200px) {
+      max-width: min(44rem, 100% - 420px);
+    }
   }
 
   .hero-eyebrow {
@@ -215,7 +228,7 @@ main.content {
     font-weight: 600;
     letter-spacing: 0.12em;
     text-transform: uppercase;
-    color: $accent-bright;
+    color: $primary;
     margin-bottom: 1rem;
   }
 
@@ -224,13 +237,19 @@ main.content {
     font-size: clamp(2.1rem, 1.3rem + 3.2vw, 3.6rem);
     font-weight: 700;
     line-height: 1.12;
-    color: white;
+    letter-spacing: -0.025em;
+    color: $ink;
     margin-bottom: 1.25rem;
+
+    .hl {
+      color: $primary;
+      white-space: nowrap;
+    }
   }
 
   .hero-description {
     font-size: clamp(1.05rem, 1rem + 0.35vw, 1.25rem);
-    color: rgba(255, 255, 255, 0.86);
+    color: $text-muted;
     line-height: 1.7;
     max-width: 40rem;
 
@@ -249,28 +268,8 @@ main.content {
       display: contents;
     }
 
-    .btn-primary {
-      background: white;
-      border-color: white;
-      color: $primary;
-
-      &:hover {
-        background: $accent-bright;
-        border-color: $accent-bright;
-        color: $navy-deep;
-        box-shadow: none;
-      }
-    }
-
     .btn-outline {
-      border-color: rgba(255, 255, 255, 0.6);
-      color: white;
-
-      &:hover {
-        background: rgba(255, 255, 255, 0.12);
-        border-color: white;
-        color: white;
-      }
+      background: white;
     }
   }
 }
@@ -285,7 +284,7 @@ main.content {
     display: inline-block;
     font-size: clamp(1.5rem, 1.3rem + 0.8vw, 1.9rem);
     font-weight: 700;
-    color: $primary;
+    color: $ink;
     margin-bottom: 1.5rem;
     padding-bottom: 0.5rem;
     border-bottom: 3px solid $accent-bright;
@@ -358,7 +357,7 @@ main.content {
     display: block;
     font-size: 1.15rem;
     font-weight: 600;
-    color: $primary;
+    color: $ink;
     line-height: 1.35;
   }
 
@@ -431,7 +430,7 @@ main.content {
     display: block;
     font-size: 1.15rem;
     font-weight: 600;
-    color: $primary;
+    color: $ink;
   }
 
   p {
@@ -476,7 +475,7 @@ main.content {
   }
 
   p {
-    color: rgba(255, 255, 255, 0.86);
+    color: rgba(255, 255, 255, 0.92);
     font-size: 1.1rem;
   }
 
@@ -492,7 +491,7 @@ main.content {
 
   h1 {
     font-size: clamp(2rem, 1.6rem + 1.6vw, 2.75rem);
-    color: $primary;
+    color: $ink;
     font-weight: 700;
     margin-bottom: 1.25rem;
     padding-bottom: 0.75rem;
@@ -502,7 +501,7 @@ main.content {
 
   h2 {
     font-size: 1.5rem;
-    color: $primary;
+    color: $ink;
     margin-top: 2.5rem;
     margin-bottom: 1rem;
     font-weight: 600;
@@ -510,7 +509,7 @@ main.content {
 
   h3 {
     font-size: 1.25rem;
-    color: $secondary;
+    color: $ink;
     margin-top: 2rem;
     margin-bottom: 0.75rem;
     font-weight: 600;
@@ -544,7 +543,7 @@ main.content {
 
   h3 {
     margin-top: 0;
-    color: $primary;
+    color: $ink;
   }
 
   > p:last-child {
@@ -575,7 +574,7 @@ main.content {
 
   h3 {
     margin-top: 0.5rem;
-    color: $primary;
+    color: $ink;
   }
 
   p:last-child {
@@ -692,7 +691,7 @@ main.content {
 
   .course-title {
     font-weight: 600;
-    color: $primary;
+    color: $ink;
     margin-bottom: 0.5rem;
   }
 
@@ -739,7 +738,7 @@ main.content {
     text-decoration: none;
 
     &:hover {
-      color: $accent-bright;
+      color: $sky;
       text-decoration: underline;
     }
   }
@@ -756,11 +755,6 @@ main.content {
   .alt-section,
   .cta-band {
     border-radius: 14px;
-  }
-
-  .hero-section::before {
-    -webkit-mask-image: linear-gradient(to bottom, transparent 55%, black 100%);
-    mask-image: linear-gradient(to bottom, transparent 55%, black 100%);
   }
 }
 
@@ -847,7 +841,7 @@ main.content {
   display: block;
   font-size: clamp(1.35rem, 1.2rem + 0.6vw, 1.6rem);
   font-weight: 700;
-  color: $primary;
+  color: $ink;
   line-height: 1.2;
   white-space: nowrap;
 }
@@ -884,13 +878,13 @@ main.content {
     position: relative;
     padding-left: 1.4rem;
     font-size: 0.95rem;
-    color: rgba(255, 255, 255, 0.86);
+    color: $text-muted;
 
     &::before {
       content: "\2713";
       position: absolute;
       left: 0;
-      color: $accent-bright;
+      color: $primary;
       font-weight: 700;
     }
   }
@@ -929,7 +923,7 @@ main.content {
     display: block;
     font-size: 1.25rem;
     font-weight: 700;
-    color: $primary;
+    color: $ink;
     margin-bottom: 0.35rem;
   }
 

@@ -135,6 +135,8 @@ Scope and price are agreed in writing before any work starts.
 
 [Final pricing depends on scope, the systems involved, the state of your data, and timeline.]{.pricing-note}
 
+Larger organization? See [Enterprise Solutions](/enterprise.qmd) for private AI assistants and a governed platform for employee-built apps.
+
 ---
 
 ## Start with a conversation
